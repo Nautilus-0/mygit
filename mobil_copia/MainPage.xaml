@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Mobil.MainPage"
+             Title="PiTsería"
+             BackgroundColor="#1C1C1E">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,16" Spacing="14">
+
+            <Label Text="Armá tu pitsa"
+                   FontSize="30"
+                   FontAttributes="Bold"
+                   TextColor="White" />
+
+            <Label Text="Ingresa tu Nombre"
+                FontSize="15"/>
+                <Border BackgroundColor="Orange" StrokeShape= "RoundRectangle 10">
+                <Entry x:Name="input" TextColor="Black" BackgroundColor="Orange" />
+                </Border>
+
+
+            
+
+            <Label Text="Tamaño"
+                   FontSize="18"
+                   TextColor="#8E8E93" />
+
+            <VerticalStackLayout Spacing="8">
+                <Border BackgroundColor="#FF9F0A"
+                        StrokeShape="RoundRectangle 10"
+                        Padding="12,10">
+                    <HorizontalStackLayout Spacing="10">
+                        <RadioButton x:Name="PzaChica"
+                                     GroupName="Tamano"
+                                     TextColor="Black" />
+                        <Label Text="Chica"
+                               TextColor="Black"
+                               VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                </Border>
+                <Border BackgroundColor="#FF9F0A"
+                        StrokeShape="RoundRectangle 10"
+                        Padding="12,10">
+                    <HorizontalStackLayout Spacing="10">
+                        <RadioButton x:Name="PzaMediana"
+                                     GroupName="Tamano"
+                                     TextColor="Black" />
+                        <Label Text="Mediana"
+                               TextColor="Black"
+                               VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                </Border>
+                <Border BackgroundColor="#FF9F0A"
+                        StrokeShape="RoundRectangle 10"
+                        Padding="12,10">
+                    <HorizontalStackLayout Spacing="10">
+                        <RadioButton x:Name="PzaGrande"
+                                     GroupName="Tamano"
+                                     TextColor="Black" />
+                        <Label Text="Grande"
+                               TextColor="Black"
+                               VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+
+            <Label Text="Ingredientes extras"
+                   FontSize="18"
+                   TextColor="#8E8E93" />
+
+            <HorizontalStackLayout Spacing="0">
+                <VerticalStackLayout Spacing="8">
+                    <HorizontalStackLayout Spacing="8">
+                        <CheckBox x:Name="pepe" Color="#FF9F0A" />
+                        <Label Text="Peperoni" TextColor="White" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="8">
+                        <CheckBox x:Name="Jam" Color="#FF9F0A" />
+                        <Label Text="Jamón" TextColor="White" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="8">
+                        <CheckBox x:Name="champ" Color="#FF9F0A" />
+                        <Label Text="Champiñón" TextColor="White" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+                <VerticalStackLayout Spacing="8" >
+                    <HorizontalStackLayout Spacing="8">
+                        <CheckBox x:Name="sal" Color="#FF9F0A" />
+                        <Label Text="Sal" TextColor="White" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="8">
+                        <CheckBox x:Name="chicha" Color="#FF9F0A" />
+                        <Label Text="chicha" TextColor="White" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="8">
+                        <CheckBox x:Name="tocino" Color="#FF9F0A" />
+                        <Label Text="tocino" TextColor="White" VerticalOptions="Center" />
+                    </HorizontalStackLayout>   
+                </VerticalStackLayout>
+
+                  <VerticalStackLayout>
+                  <Border BackgroundColor="Orange" StrokeShape= "RoundRectangle 10">
+                    <Picker x:Name="pickle" Title= "Tipo Entrega" BackgroundColor="Orange" TextColor="Black">
+                    <Picker.ItemsSource>
+                    <x:Array Type="{x:Type x:String}">
+                    <x:String>Aquimero</x:String>
+                    <x:String>Remotamente</x:String>
+                    </x:Array>
+                     </Picker.ItemsSource>
+                     </Picker>
+                     </Border>
+                    
+                    </VerticalStackLayout>
+            </HorizontalStackLayout>
+
+            
+
+            <Button x:Name="BtnCalcular"
+                    Text="Calcular pedido"
+                    BackgroundColor="#FF9F0A"
+                    TextColor="Black"
+                    CornerRadius="12"
+                    HeightRequest="52"
+                    Clicked="OnCalcularClicked" />
+
+            <Label x:Name="ResumenLabel"
+                   Text="Elige tamaño y toppings"
+                   TextColor="#8E8E93"
+                   FontSize="16" />
+
+                   <HorizontalStackLayout Spacing="10">
+
+            <Label x:Name="TotalLabel"
+                   Text="Total: $0.00"
+                   TextColor="White"
+                   FontSize="26"
+                   FontAttributes="Bold" />
+                   
+
+
+                   <Button x:Name="Clear" 
+                   Text="Clear"
+                   TextColor="Black"
+                   BackgroundColor="orange"
+                   Clicked="OnClearClicked"/>
+
+                   </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
