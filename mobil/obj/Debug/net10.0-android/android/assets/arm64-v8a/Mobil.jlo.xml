@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc64b08c2cf12970a6ce" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="Mobil.MainActivity, Mobil">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64b08c2cf12970a6ce" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="Mobil.MainApplication, Mobil" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="Mobil" module-name="Mobil.dll">
+    <type assembly-qualified-name="Mobil.MainActivity, Mobil, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="mobil.MainActivity" java-key="crc64b08c2cf12970a6ce.MainActivity" managed-key="Mobil.MainActivity" partial-assembly-qualified-name="Mobil.MainActivity, Mobil" />
+    <type assembly-qualified-name="Mobil.MainApplication, Mobil, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="mobil.MainApplication" java-key="crc64b08c2cf12970a6ce.MainApplication" managed-key="Mobil.MainApplication" partial-assembly-qualified-name="Mobil.MainApplication, Mobil" />
+  </acw-types>
+</api>

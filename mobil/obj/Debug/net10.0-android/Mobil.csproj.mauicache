@@ -1,0 +1,12 @@
+ProjectPath=/home/nautilus/Documentos/eskul/mobil/Mobil.csproj
+TargetFramework=net10.0-android
+Configuration=Debug
+AndroidSdkDirectory=/home/nautilus/Android/Sdk
+_AndroidSdkDirectory=/home/nautilus/Android/Sdk/
+JavaSdkDirectory=/home/nautilus/.sdkman/candidates/java/17.0.13-tem
+_JavaSdkDirectory=/home/nautilus/.sdkman/candidates/java/17.0.13-tem/
+RuntimeIdentifiers=android-arm64
+android-x64
+MauiWorkloadVersion=10.0.110
+AndroidIncludeDebugSymbols=True
+DebugSymbols=true
